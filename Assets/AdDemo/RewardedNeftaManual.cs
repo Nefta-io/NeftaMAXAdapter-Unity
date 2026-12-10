@@ -113,7 +113,7 @@ namespace AdDemo
                 {
                     if (track.Index == 0)
                     {
-                        MaxSdk.SetInterstitialExtraParameter(track.AdUnitId, "jC7Fp", "");
+                        MaxSdk.SetRewardedAdExtraParameter(track.AdUnitId, "jC7Fp", "");
                         NeftaAdapterEvents.OnExternalMediationRequest(NeftaAdapterEvents.AdType.Rewarded, track.AdUnitId);
 
                         _ui.SetStatus($"Loading {track.AdUnitId} as Default");
@@ -133,7 +133,7 @@ namespace AdDemo
             track.Insight = insight;
             if (track.Index != 0)
             {
-                MaxSdk.SetInterstitialExtraParameter(track.AdUnitId, "disable_auto_retries", "true");   
+                MaxSdk.SetRewardedAdExtraParameter(track.AdUnitId, "disable_auto_retries", "true");   
             }
             var bidFloor = "";
             if (track.Insight._floorPrice >= 0)
