@@ -99,7 +99,7 @@ namespace AdDemo
                 if (insights.Insight != null)
                 {
                     LoadOptimizedTrack(track, insights.Insight);
-                    if (track.Index ==  1)
+                    if (track.Index == 1)
                     {
                         if (_tracks.Length > 2 && _tracks[2].State == State.Idle && insights.Insight._insightB != null) {
                             LoadOptimizedTrack(_tracks[2], insights.Insight._insightB);

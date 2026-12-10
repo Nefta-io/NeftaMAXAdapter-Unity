@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using NeftaCustomAdapter.Editor;
 using UnityEditor;
+using UnityEditor.AssetPackage;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
@@ -19,7 +20,7 @@ namespace Editor
             
             try
             {
-                AssetDatabase.ExportPackage(assetPaths, packageName, ExportPackageOptions.Recurse);
+                Package.Export(new ExportPackageParameters(assetPaths, packageName, "", ExportPackageOptions.Recurse));
                 Debug.Log($"Finished exporting {packageName}");   
             }
             catch (Exception e)
